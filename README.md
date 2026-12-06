@@ -134,3 +134,7 @@ Detaylı rehber için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına göz atabili
 ⭐ **Projeyi beğendiyseniz yıldız vermeyi unutmayın!**
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

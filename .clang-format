@@ -1,7 +1,0 @@
-BasedOnStyle: Google
-IndentWidth: 4
-ColumnLimit: 120
-BreakBeforeBraces: Allman
-AllowShortIfStatementsOnASingleLine: false
-IndentCaseLabels: true
-SortIncludes: true
